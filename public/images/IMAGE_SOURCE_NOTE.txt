@@ -1,0 +1,9 @@
+Destination image update:
+- Route and gallery cards now point to local HD files in public/images/destinations/hd/.
+- Run `npm.cmd run images:download` once to fetch real photos from Pexels and Wikimedia Commons.
+- `npm run dev` and `npm run build` also run the downloader automatically before Vite.
+- Downloaded files are local and individually replaceable. Keep the same filename when replacing them.
+- The downloader does not overwrite existing images unless called with the force-refresh command.
+- Existing low-resolution local destination crops remain as fallback files if a particular HD photo cannot be downloaded.
+- The script writes source, author and license details to public/images/destinations/hd/IMAGE_CREDITS.md after the images are synced.
+- The approved hero, vehicles, logo, colours, type, layout and section styling are otherwise unchanged.
